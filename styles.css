@@ -1,0 +1,439 @@
+:root {
+  /* JS settings in settings.js override these when they are set. */
+  --calendar-background-image: none;
+  --calendar-font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  --calendar-display-font: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
+  --calendar-accent-color: #9d1c28;
+  --calendar-locked-color: #a89880;
+  --calendar-today-color: #c4a15a;
+  --calendar-past-color: #1f6b45;
+  --paper: #fbf7f0;
+  --ink: #1c2b24;
+  --muted: #6d6458;
+  --night: #10241c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--calendar-font-family);
+  color: #f7f1e6;
+  background-color: var(--night);
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% -8%, rgba(255, 214, 150, 0.2), transparent 58%),
+    radial-gradient(ellipse 40% 30% at 100% 100%, rgba(157, 28, 40, 0.22), transparent 60%),
+    linear-gradient(180deg, #1a4032 0%, #10241c 42%, #0b1914 100%);
+  min-height: 100vh;
+}
+
+body.has-photo {
+  background-image:
+    linear-gradient(180deg, rgba(12, 28, 22, 0.78), rgba(8, 18, 14, 0.88)),
+    var(--calendar-background-image);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.snow {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.snowflake {
+  position: absolute;
+  top: -8%;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1;
+  user-select: none;
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+.page {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: min(980px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.page-header {
+  padding: 2.5rem 0 1.25rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.4rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #e7d7b0;
+}
+
+.site-title {
+  margin: 0;
+  font-family: var(--calendar-display-font);
+  font-weight: 650;
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.site-subtitle {
+  margin: 0.6rem auto 0;
+  max-width: 28rem;
+  font-size: 1.05rem;
+  color: rgba(247, 241, 230, 0.86);
+}
+
+.year-chip {
+  display: inline-block;
+  margin: 1rem 0 0;
+  padding: 0.28rem 0.8rem;
+  border: 1px solid rgba(228, 205, 150, 0.7);
+  border-radius: 999px;
+  color: #f3e2bc;
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.calendar-area {
+  flex: 1;
+  padding-bottom: 2rem;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.day-card {
+  appearance: none;
+  width: 100%;
+  margin: 0;
+  padding: 0.7rem 0.65rem 0.6rem;
+  min-height: 7.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #eadfce;
+  border-radius: 16px;
+  box-shadow: 0 10px 22px rgba(6, 16, 12, 0.16);
+  cursor: pointer;
+  font: inherit;
+  overflow: hidden;
+  transition: transform 140ms ease, box-shadow 140ms ease, border-color 140ms ease;
+}
+
+.day-card:focus-visible {
+  outline: 2px solid var(--calendar-today-color);
+  outline-offset: 3px;
+}
+
+.day-card-number {
+  font-family: var(--calendar-display-font);
+  font-size: 2rem;
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--calendar-accent-color);
+}
+
+.day-card-label {
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+}
+
+.day-card-preview {
+  margin-top: 0.3rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: var(--muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.day-card-preview-image {
+  margin-top: 0.35rem;
+  width: 100%;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.day-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  margin-top: 0.45rem;
+}
+
+.badge {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.day-card-status-icon {
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.day-card:disabled {
+  opacity: 1;
+}
+
+.day-card.is-locked {
+  background: #f4efe6;
+  color: #7a7166;
+  cursor: default;
+  box-shadow: none;
+}
+
+.day-card.is-locked .day-card-number {
+  color: var(--calendar-locked-color);
+}
+
+.day-card.is-today {
+  border-color: var(--calendar-today-color);
+  box-shadow:
+    0 0 0 3px rgba(196, 161, 90, 0.28),
+    0 12px 26px rgba(6, 16, 12, 0.22);
+}
+
+.day-card.is-today .badge,
+.day-card.is-today .day-card-number {
+  color: var(--calendar-today-color);
+}
+
+.day-card.is-past .day-card-number,
+.day-card.is-past .badge-open {
+  color: var(--calendar-past-color);
+}
+
+.day-card.is-christmas .day-card-number::after {
+  content: " ★";
+  font-size: 0.7rem;
+  color: var(--calendar-today-color);
+}
+
+.day-card.is-clickable:hover {
+  transform: translateY(-3px);
+  border-color: var(--calendar-today-color);
+  box-shadow: 0 14px 28px rgba(6, 16, 12, 0.24);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem 1.25rem;
+  margin-top: 1.25rem;
+  font-size: 0.82rem;
+  color: rgba(247, 241, 230, 0.86);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.legend-swatch {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 999px;
+}
+
+.legend-future .legend-swatch {
+  background: var(--calendar-locked-color);
+}
+
+.legend-today .legend-swatch {
+  background: var(--calendar-today-color);
+}
+
+.legend-past .legend-swatch {
+  background: var(--calendar-past-color);
+}
+
+.page-footer {
+  padding: 0.4rem 0 2rem;
+  text-align: center;
+  font-size: 0.82rem;
+  color: rgba(247, 241, 230, 0.72);
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+.footer-note {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(8, 16, 13, 0.62);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease;
+}
+
+.modal-backdrop.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal {
+  position: relative;
+  width: min(440px, 100%);
+  padding: 1.4rem 1.4rem 1.3rem;
+  color: var(--ink);
+  background: var(--paper);
+  border-radius: 18px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.75rem;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.modal-kicker {
+  margin: 0 0 0.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--calendar-accent-color);
+}
+
+.modal-body h2 {
+  margin: 0;
+  font-family: var(--calendar-display-font);
+  font-size: 1.7rem;
+  font-weight: 650;
+  line-height: 1.15;
+}
+
+.modal-body p {
+  margin: 0.55rem 0 0;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.modal-preview img {
+  display: block;
+  width: 100%;
+  margin-top: 0.85rem;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.modal-link {
+  display: inline-flex;
+  margin-top: 1rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  background: var(--calendar-accent-color);
+  color: #fffaf4;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.modal-link:hover {
+  filter: brightness(1.08);
+}
+
+@media (max-width: 800px) {
+  .calendar-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .page {
+    width: min(100% - 1.5rem, 980px);
+  }
+
+  .page-header {
+    padding-top: 1.75rem;
+  }
+
+  .calendar-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .day-card {
+    padding: 0.6rem 0.55rem 0.55rem;
+    border-radius: 12px;
+  }
+
+  .day-card-number {
+    font-size: 1.45rem;
+  }
+
+  .day-card-preview {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .calendar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
