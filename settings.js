@@ -47,7 +47,7 @@ window.ADVENT_SETTINGS = {
 
   // Optional. Set to "YYYY-MM-DD" to preview the calendar as of that day.
   // Leave it null so the calendar follows the real date.
-  previewDate: "2026-12-02",
+  previewDate: "2026-12-12",
 
   // ---- DAY CONFIGURATION ----
   // One entry for each day from 1 to 25.
