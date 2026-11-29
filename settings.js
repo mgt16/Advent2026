@@ -47,7 +47,7 @@ window.ADVENT_SETTINGS = {
 
   // Optional. Set to "YYYY-MM-DD" to preview the calendar as of that day.
   // Leave it null so the calendar follows the real date.
-  previewDate: null,
+  previewDate: 2026-12-02,
 
   // ---- DAY CONFIGURATION ----
   // One entry for each day from 1 to 25.
@@ -61,9 +61,9 @@ window.ADVENT_SETTINGS = {
   days: [
     {
       day: 1,
-      title: "Cozy Playlist",
-      url: "https://open.spotify.com/",
-      description: "A warm, cozy music playlist to start the season.",
+      title: "The Cat and the Canary",
+      url: "https://archive.org/details/the-cat-and-the-canary-1939-legendado-pt",
+      description: "Bob Hope and Paulette Goddard yuck it up in this spooky noir.",
       previewImage: "",
     },
     {
