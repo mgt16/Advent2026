@@ -61,10 +61,10 @@ window.ADVENT_SETTINGS = {
   days: [
     {
       day: 1,
-      title: "Cozy Playlist",
-      url: "https://open.spotify.com/",
-      description: "A warm, cozy music playlist to start the season.",
-      previewImage: "",
+      title: "R0-MANCE!",
+      url: "https://archive.org/details/it.-happened.-one.-night.-1934.1080p.-blu-ray.x-264.-yify",
+      description: "A reporter and an heiress duke it out in the screwball classic..and find ROMANCE!",
+      previewImage: "https://static1.squarespace.com/static/539dffebe4b080549e5a5df5/53e7dd65e4b0c0d88b5a8d16/646b814c32722b02aec2248f/1759419156987/It-Happened-One-Night-vintage-movie-poster-museum-outlets.jpg?format=1500w",
     },
     {
       day: 2,
