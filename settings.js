@@ -68,9 +68,9 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 2,
-      title: "Cookie Recipe",
-      url: "https://www.allrecipes.com/",
-      description: "Bake something sweet and share it with a friend.",
+      title: "The Best Chocolate Chip Cookies!",
+      url: "https://recipesage.com/api/share/recipe/9397fc3f-2c9a-47b7-a5f5-84f853e3a524",
+      description: "This recipe is our for our favorite chocolate chip cookies ever!",
       previewImage: "",
     },
     {
