@@ -64,7 +64,7 @@ window.ADVENT_SETTINGS = {
       title: "The Cat and the Canary",
       url: "https://archive.org/details/the-cat-and-the-canary-1939-legendado-pt",
       description: "Bob Hope and Paulette Goddard yuck it up in this spooky noir.",
-      previewImage: "",
+      previewImage: "https://www.classic-monsters.com/wp-content/uploads/2019/11/Cat-and-the-Canary-Main.jpg",
     },
     {
       day: 2,
