@@ -124,10 +124,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 10,
-      title: "Gratitude List",
-      url: "https://keep.google.com/",
-      description: "Write down three things you're grateful for today.",
-      previewImage: "",
+      title: "Would You Steal a Stollen?",
+      url: "https://www.youtube.com/watch?v=6l-RWZ8KiFU&t=323s",
+      description: "Learn the history of Germany's most famous Christmas Bread!",
+      previewImage: "https://content.zingermans.com/app/uploads/2023/06/stollen_2016-460x244.jpg",
     },
     {
       day: 11,
