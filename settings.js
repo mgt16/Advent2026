@@ -152,10 +152,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 14,
-      title: "Acts of Kindness",
-      url: "https://www.randomactsofkindness.org/",
-      description: "Do one small, unexpected kind thing today.",
-      previewImage: "",
+      title: "The Mystery Box Returns!",
+      url: "https://www.youtube.com/watch?v=XKBpnTZS0rY&list=PLSvzsX4wJ8Gw&index=1",
+      description: "Decode the spooky message on the top of the fantastical mystery box.",
+      previewImage: "https://assets-cdn.vam.ac.uk/2017/11/07/14/21/25/0641ab5d-ea2b-4161-85e4-1f825d6ede62/2560.jpg",
     },
     {
       day: 15,
