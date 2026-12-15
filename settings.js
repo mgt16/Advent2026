@@ -89,10 +89,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 5,
-      title: "Write a Card",
-      url: "https://mail.google.com/",
-      description: "Send a kind note or card to someone you appreciate.",
-      previewImage: "",
+      title: "Don't Eat the Gingerbread!",
+      url: "https://www.instructables.com/Cardboard-Gingerbread-Cat-House",
+      description: "Make a HUGE gingerbread house out of cardboard! But don't take a bite out of it!",
+      previewImage: "https://content.instructables.com/FAX/7FGF/KHVZOCVX/FAX7FGFKHVZOCVX.png?frame=true&width=875&height=1024&fit=bounds&md=MjAyMC0xMS0yNCAxMDo1NDoyMC4w",
     },
     {
       day: 6,
