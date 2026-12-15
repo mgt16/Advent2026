@@ -75,10 +75,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 3,
-      title: "Winter Walk",
-      url: "https://www.google.com/maps",
-      description: "Find a new route for a peaceful winter walk.",
-      previewImage: "",
+      title: "Mystery Box?",
+      url: "https://www.youtube.com/watch?v=-j1g81iM28g&list=PLSvzsX4wJ8Gw&index=2",
+      description: "Uncover a charming mystery on the top of an antique box!",
+      previewImage: "https://assets-cdn.vam.ac.uk/2017/11/07/14/21/25/0641ab5d-ea2b-4161-85e4-1f825d6ede62/2560.jpg",
     },
     {
       day: 4,
