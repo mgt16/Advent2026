@@ -159,9 +159,9 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 15,
-      title: "Story Time",
-      url: "https://www.gutenberg.org/",
-      description: "Read a short story or a chapter of a favorite book.",
+      title: "More Storytelling Muppets!",
+      url: "https://archive.org/details/jim-hensons-the-storyteller-mkv",
+      description: "Join the muppets for some retellings of traditional folktales.",
       previewImage: "",
     },
     {
