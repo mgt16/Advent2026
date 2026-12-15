@@ -138,10 +138,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 12,
-      title: "New Recipe",
-      url: "https://tasty.co/",
-      description: "Try cooking or ordering a dish you've never had.",
-      previewImage: "",
+      title: "Cookies that look like the movie house floor!",
+      url: "https://recipesage.com/api/share/recipe/a81c1ba2-011a-42c1-9763-95531345f8d0",
+      description: "Try your hand at making the silliest, tastiest cookies - and maybe add a Christmas twist with candy canes!",
+      previewImage: "https://chefbook-prod.s3.us-west-2.amazonaws.com/1765661385340-284ddf4cc2c555",
     },
     {
       day: 13,
