@@ -131,10 +131,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 11,
-      title: "Game Night",
-      url: "https://boardgamearena.com/",
-      description: "Play a game with someone you care about.",
-      previewImage: "",
+      title: "Think you have it bad...",
+      url: "https://www.youtube.com/watch?v=hHWPvEYjy6o&t=524s",
+      description: "Ever wonder what the worst job was to have at Christmas?",
+      previewImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyHdNi-Pc3DFtoHMxISsPdQrlEmjmXNvrnZOVHtW5MEA&s=10",
     },
     {
       day: 12,
