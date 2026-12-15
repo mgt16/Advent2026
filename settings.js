@@ -96,10 +96,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 6,
-      title: "Give Back",
-      url: "https://www.donorschoose.org/",
-      description: "Find a way to give—time, money, or kindness.",
-      previewImage: "",
+      title: "I would give my HEART.",
+      url: "https://www.youtube.com/watch?v=cBCYZ9jIJkI&list=PLSvzsX4wJ8Gw&index=14",
+      description: "Listen to a choir sing poet Christina Rosetti's In the Bleak Midwinter, where there was snow on snow on snow.",
+      previewImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc9owtzQYiUZDZcmLywZ9hZEqBA7R32ugcsX52KWv9aA&s=10",
     },
     {
       day: 7,
