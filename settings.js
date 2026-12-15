@@ -85,7 +85,7 @@ window.ADVENT_SETTINGS = {
       title: "Hot Chocolate Fit for a King",
       url: "https://www.youtube.com/watch?v=GnQJCPlPsuo&list=PLSvzsX4wJ8Gw&index=15",
       description: "Learn how to make the same hot chocolate that they drink at Versailles.",
-      previewImage: "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/201169-the-king-s-tour-a-christmas-theatrical-tour-to-experience-at-the-palace-of-versailles",
+      previewImage: "https://static.wixstatic.com/media/8f3e59_c01df25488d74c75a17732a351d031b5~mv2.png/v1/fill/w_855,h_859,al_c,q_90,enc_avif,quality_auto/8f3e59_c01df25488d74c75a17732a351d031b5~mv2.png",
     },
     {
       day: 5,
@@ -111,7 +111,7 @@ window.ADVENT_SETTINGS = {
     {
       day: 8,
       title: "Learn Something",
-      url: "https://www.wikipedia.org/",
+      url: "",
       description: "Discover a new fact or tradition from another culture.",
       previewImage: "",
     },
