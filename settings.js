@@ -61,17 +61,17 @@ window.ADVENT_SETTINGS = {
   days: [
     {
       day: 1,
-      title: "The Cat and the Canary",
+      title: "Christmas Yes, but Spookiness First.",
       url: "https://archive.org/details/the-cat-and-the-canary-1939-legendado-pt",
       description: "Bob Hope and Paulette Goddard yuck it up in this spooky noir.",
       previewImage: "https://www.classic-monsters.com/wp-content/uploads/2019/11/Cat-and-the-Canary-Main.jpg",
     },
     {
       day: 2,
-      title: "Cookie Recipe",
-      url: "https://www.allrecipes.com/",
-      description: "Bake something sweet and share it with a friend.",
-      previewImage: "",
+      title: "Deck the Halls!",
+      url: "https://www.youtube.com/watch?v=tB2O3mY1zMU",
+      description: "Make a wreath worthy of any Victorian Lady",
+      previewImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFcqw1MfnGqOzJP8vUDRGkEYC9fIeVF4myvG6v7m5uaw&s=10",
     },
     {
       day: 3,
