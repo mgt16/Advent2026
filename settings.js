@@ -103,10 +103,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 7,
-      title: "Photo Memory",
-      url: "https://photos.google.com/",
-      description: "Look back at a favorite memory from this year.",
-      previewImage: "",
+      title: "Ye Olde Christmas",
+      url: "https://archive.org/details/oldchristmas",
+      description: "Listen to Washington Irvings' Sketches of Yuletides of Yore",
+      previewImage: "https://kwp-books.com/WebRoot/Store5/Shops/73a11093-7524-4146-939a-23d6357b44fc/61E8/4763/6BDA/A872/1C98/0A48/332A/7EC6/OC_Front1.jpg",
     },
     {
       day: 8,
