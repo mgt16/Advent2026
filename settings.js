@@ -82,10 +82,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 4,
-      title: "Holiday Movie Night",
-      url: "https://www.letterboxd.com/",
-      description: "Pick a classic movie to watch tonight.",
-      previewImage: "",
+      title: "Hot Chocolate Fit for a King",
+      url: "https://www.youtube.com/watch?v=GnQJCPlPsuo&list=PLSvzsX4wJ8Gw&index=15",
+      description: "Learn how to make the same hot chocolate that they drink at Versailles.",
+      previewImage: "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/201169-the-king-s-tour-a-christmas-theatrical-tour-to-experience-at-the-palace-of-versailles",
     },
     {
       day: 5,
