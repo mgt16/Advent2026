@@ -145,10 +145,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 13,
-      title: "Starry Night",
-      url: "https://stellarium-web.org/",
-      description: "Look up at the night sky and find a new constellation.",
-      previewImage: "",
+      title: "One Pudding House, Please.",
+      url: "https://makerworld.com/en/models/888715-christmas-pudding-village-house#profileId-844644",
+      description: "Print one or a little village of cute Christmas Pudding Houses!",
+      previewImage: "https://makerworld.bblmw.com/makerworld/model/US4aa63595521bfe/design/2024-12-24_9230caa66463b.jpg?x-oss-process=image/resize,w_1000/format,webp",
     },
     {
       day: 14,
