@@ -117,10 +117,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 9,
-      title: "Build Something",
-      url: "https://www.instructables.com/",
-      description: "Try a small DIY project or craft.",
-      previewImage: "",
+      title: "Muppets for Christmas!",
+      url: "https://archive.org/details/jim-hensons-the-storyteller-greek-myths-mkv",
+      description: "Learn about Greek Myths with the help of some familiar friends.",
+      previewImage: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Title.greekmyths.jpg/250px-Title.greekmyths.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     },
     {
       day: 10,
