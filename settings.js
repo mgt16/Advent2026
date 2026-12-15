@@ -110,10 +110,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 8,
-      title: "Learn Something",
-      url: "",
-      description: "Discover a new fact or tradition from another culture.",
-      previewImage: "",
+      title: "Totally Eatable Logs.",
+      url: "https://www.kingarthurbaking.com/recipes/easy-buche-de-noel-recipe",
+      description: "Nothing says Christmas like eating the a Buche.",
+      previewImage: "https://www.kingarthurbaking.com/sites/default/files/styles/lg_1x_1360px/public/2019-10/buche-de-noel_0919_0.jpg?itok=dX8GRI5D",
     },
     {
       day: 9,
