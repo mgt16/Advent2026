@@ -187,10 +187,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 19,
-      title: "",
+      title: "A Goose fit for a Cratchit",
       url: "https://youtu.be/3dDEkK_QHD0?si=UMOYAdSb9xwe5aUt",
-      description: "Find a thoughtful podcast episode and really listen.",
-      previewImage: "",
+      description: "Learn how to make a Dickens-accurate Christmas Goose.",
+      previewImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBEzfFwtlAxskWh-F5rj5QpCFhLNP8I1iXhArB6jyixw&s=10",
     },
     {
       day: 20,
