@@ -162,7 +162,7 @@ window.ADVENT_SETTINGS = {
       title: "More Storytelling Muppets!",
       url: "https://archive.org/details/jim-hensons-the-storyteller-mkv",
       description: "Join the muppets for some retellings of traditional folktales.",
-      previewImage: "",
+      previewImage: "https://m.media-amazon.com/images/S/pv-target-images/fbdd26eb15105cb057be3d8d3ea9bab4e1bd767d49cbf3cf91a44d3b15e69c9b.jpg",
     },
     {
       day: 16,
