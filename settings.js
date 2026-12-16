@@ -166,10 +166,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 16,
-      title: "Warm Drink",
-      url: "https://www.youtube.com/results?search_query=hot+chocolate+recipe",
-      description: "Make a special warm drink and savor it slowly.",
-      previewImage: "",
+      title: "Sinking Apple Cake?",
+      url: "https://recipesage.com/api/share/recipe/ca14bd57-aadb-44af-bc35-b70b229c136e",
+      description: "This recipe is actually very easy to make! Try this delicous M&N favorite with whipped cream flavored with almond extract.",
+      previewImage: "https://chefbook-prod.s3.us-west-2.amazonaws.com/1579019803677",
     },
     {
       day: 17,
