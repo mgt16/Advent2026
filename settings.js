@@ -187,8 +187,8 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 19,
-      title: "Listen Deeply",
-      url: "https://podcasts.apple.com/",
+      title: "",
+      url: "https://youtu.be/3dDEkK_QHD0?si=UMOYAdSb9xwe5aUt",
       description: "Find a thoughtful podcast episode and really listen.",
       previewImage: "",
     },
