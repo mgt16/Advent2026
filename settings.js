@@ -180,10 +180,10 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 18,
-      title: "Creative Break",
-      url: "https://www.canva.com/",
-      description: "Draw, design, or doodle something festive.",
-      previewImage: "",
+      title: "Love Came Down",
+      url: "https://youtu.be/zIr5th0d44Y?list=PLSvzsX4wJ8Gw",
+      description: "Enjoy another Christina Rosetti Christmas Carol called Love Came Down at Christmas.",
+      previewImage: "https://southofwatford.org/wp-content/uploads/2020/12/xmas-love-came-down-marg-tarrant.jpg",
     },
     {
       day: 19,
