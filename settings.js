@@ -166,17 +166,17 @@ window.ADVENT_SETTINGS = {
     },
     {
       day: 16,
-      title: "Sinking Apple Cake?",
+      title: "Sinking Apple Cake",
       url: "https://recipesage.com/api/share/recipe/ca14bd57-aadb-44af-bc35-b70b229c136e",
       description: "This recipe is actually very easy to make! Try this delicous M&N favorite with whipped cream flavored with almond extract.",
       previewImage: "https://chefbook-prod.s3.us-west-2.amazonaws.com/1579019803677",
     },
     {
       day: 17,
-      title: "Future Plans",
-      url: "https://calendar.google.com/",
-      description: "Plan a small gathering or call with someone you miss.",
-      previewImage: "",
+      title: "Hark the Paper Angels Sing!",
+      url: "https://www.youtube.com/watch?v=r4CEFH2l_Qc&t=1s",
+      description: "Create a paper angel garland to sing over your nativity.",
+      previewImage: "https://www.english-heritage.org.uk/siteassets/home/members-area/exclusive-content/2018/angel-garland/angel-garland-header1440x612.jpg?w=1440&h=612&mode=crop&scale=both&quality=100&anchor=NoFocus&WebsiteVersion=20200219",
     },
     {
       day: 18,
